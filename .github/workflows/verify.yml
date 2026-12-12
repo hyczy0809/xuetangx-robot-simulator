@@ -1,0 +1,20 @@
+name: Ubuntu 作业验证
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: 运行基础版、避障版与单元测试
+        run: |
+          python3 -m unittest -v
+          python3 robot_sim.py --baseline --seed 7 --delay 0 --svg out/baseline.svg
+          python3 robot_sim.py --seed 7 --delay 0 --svg out/obstacle.svg
+      - name: 在 Ubuntu 的交互式 Bash 验证 .bashrc
+        run: |
+          bash bash/install-aliases.sh
+          bash bash/install-aliases.sh
+          test "$(grep -Fxc '# xuetangx-robot-simulator aliases' ~/.bashrc)" -eq 1
+          bash -ic 'set -e; type xll xgs xsim; xll; xgs; xsim --obstacle-pos 1 --delay 0 --svg out/immediate.svg'

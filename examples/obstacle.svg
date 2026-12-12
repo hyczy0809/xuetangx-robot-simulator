@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" role="img" aria-labelledby="title desc">
+<title id="title">机器人运动轨迹</title>
+<desc id="desc">横轴为控制轮次，纵轴为机器人位置，圆点表示最终停止位置。</desc>
+<rect width="760" height="350" rx="16" fill="#f4f8fa"/>
+<g font-family="sans-serif" fill="#163f4a">
+<text x="30" y="38" font-size="24" font-weight="bold">机器人运动轨迹</text>
+<text x="30" y="68" font-size="14">位置（米）</text>
+<text x="730" y="38" text-anchor="end" font-size="15">检测到障碍物停机 · 7.35 m · 电量 75%</text>
+<path d="M75 275.0 H695" stroke="#cbdbdf"/>
+<text x="65" y="279.0" text-anchor="end" font-size="12">0</text>
+<path d="M75 230.0 H695" stroke="#cbdbdf"/>
+<text x="65" y="234.0" text-anchor="end" font-size="12">2.5</text>
+<path d="M75 185.0 H695" stroke="#cbdbdf"/>
+<text x="65" y="189.0" text-anchor="end" font-size="12">5</text>
+<path d="M75 140.0 H695" stroke="#cbdbdf"/>
+<text x="65" y="144.0" text-anchor="end" font-size="12">7.5</text>
+<path d="M75 95.0 H695" stroke="#cbdbdf"/>
+<text x="65" y="99.0" text-anchor="end" font-size="12">10</text>
+<path id="obstacle" d="M75 131.0 H695" stroke="#a1470a" stroke-dasharray="6 4"/>
+<text x="730" y="68" text-anchor="end" font-size="14" fill="#8a400a">障碍物位置 8 m</text>
+<polyline id="trajectory" points="75.0,275.0 178.3,248.6 281.7,222.9 385.0,195.3 488.3,169.9 591.7,142.8 695.0,142.8" fill="none" stroke="#087a76" stroke-width="4" stroke-linejoin="round"/>
+<text x="75.0" y="299" text-anchor="middle" font-size="12">0</text>
+<text x="178.3" y="299" text-anchor="middle" font-size="12">1</text>
+<text x="281.7" y="299" text-anchor="middle" font-size="12">2</text>
+<text x="385.0" y="299" text-anchor="middle" font-size="12">3</text>
+<text x="488.3" y="299" text-anchor="middle" font-size="12">4</text>
+<text x="591.7" y="299" text-anchor="middle" font-size="12">5</text>
+<text x="695.0" y="299" text-anchor="middle" font-size="12">6</text>
+<circle id="stop" cx="695.0" cy="142.8" r="6" fill="#933e0b"/>
+<text x="385" y="328" text-anchor="middle" font-size="14">控制轮次</text></g></svg>
